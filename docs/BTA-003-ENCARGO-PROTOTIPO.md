@@ -1,0 +1,11 @@
+# BTA-003 — Primer prototipo funcional
+Encargo preparado para Kilo, 26 dic. 2026. Rama local aislada propuesta `kilo/bta-003-primer-prototipo`. El propietario pidió la siguiente tarea después de BTA-002. Texto entregado; no se ha verificado ejecución. No autoriza instalaciones, descargas de herramientas, gasto, fusión, publicación, instalación física ni servidores.
+
+Revisar [concepto](CONCEPTO-Y-REQUISITOS.md), [referencia gráfica](referencias/concepto-grafico-aprobado.png), [BTA-001](INVESTIGACION-MOTORES-Y-RECURSOS-BTA001.md), [BTA-002](INVESTIGACION-PROTOTIPO-BTA002.md).
+
+- Inventariar herramientas existentes Godot 4.8, Blender y SDK Java/Android/templates gratuitos; si faltan, solicitar autorización antes de obtenerlos, continuar código preparable. Proyecto Godot 4.8/GDScript, estructura y matriz de licencias, Android arm64 sin claves privadas, sin Git LFS ni costes.
+- Una escena montaña→costa con ciudad distante y un coche original/CC0 comprobado; carretera, vegetación, PBR, iluminación natural, AO, reflejos de entorno, niebla y tono. Distinguir arte provisional/final y capturas reales/maqueta.
+- Física arcade ajustable, suspensión, agarre, freno/dirección, cámara estable; evaluar referencia MIT fijando código/licencias. Palanca izquierda proporcional, pedales multitáctiles, HUD, teclado de ensayo; liberar controles ante pausa/foco/cancelación. Sin ampliar mapa.
+- Perfil local por jugador aislado, guardado versionado, validación/backup y recuperación; sin claves incrustadas, contraseñas claras ni servidores. Base de garaje/progreso ficticio y estados libre/carrera/rescate, sin consumo en carrera y con salida gratuita de emergencia. Economía y encargos posteriores.
+- Pruebas y ruta repetible con métricas, ejecución sobre herramientas existentes si disponible. Preparar APK solo si el entorno lo permite sin nuevas instalaciones; no conectar ni instalar en Motorola Edge 50 Pro o Lenovo Idea Tab sin permiso. 30 FPS sostenidos pendiente medición física, no simular resultados. Comparar renderizadores en igualdad de condiciones.
+- Entrega local con commits, diff/bundle, hashes, pruebas, informe, capturas reales si se generaron, guía y licencias. Proponer BTA-004 según resultados. No intervenir otros proyectos ni publicar código/activos.
