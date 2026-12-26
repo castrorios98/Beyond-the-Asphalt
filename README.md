@@ -1,1 +1,12 @@
-# Beyond-the-Asphalt
+# Beyond the Asphalt
+
+**Más allá del asfalto.** Concepto de videojuego de conducción en mundo abierto para Android y tablets, con estética 3D realista estilizada y experiencia arcade.
+
+![Referencia gráfica aprobada — arte conceptual, no captura de un videojuego existente](docs/referencias/concepto-grafico-aprobado.png)
+
+El objetivo es conducir, explorar y competir en una región ficticia costera que conecta ciudad, playa y montaña. Prioridad: gráficos atractivos, controles intuitivos y rendimiento fluido en dispositivos móviles.
+
+- [Documento de diseño y decisiones de concepto](docs/CONCEPTO-Y-REQUISITOS.md)
+- [Referencia gráfica aprobada](docs/referencias/concepto-grafico-aprobado.png)
+
+**Estado: preproducción.** No existe todavía un juego jugable, motor elegido, APK, medición de rendimiento ni calendario de lanzamiento. Las ideas no equivalen a funcionalidades implementadas. El nombre es el de trabajo; falta revisar disponibilidad comercial y marcas antes de distribuir públicamente.
