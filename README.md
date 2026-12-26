@@ -7,6 +7,7 @@
 El objetivo es conducir, explorar y competir en una región ficticia costera que conecta ciudad, playa y montaña. Prioridad: gráficos atractivos, controles intuitivos y rendimiento fluido en dispositivos móviles.
 
 - [Documento de diseño y decisiones de concepto](docs/CONCEPTO-Y-REQUISITOS.md)
+- [Investigación de juegos, GTA VI y técnicas 3D para móvil](docs/INVESTIGACION-JUEGOS-MUNDO-ABIERTO-20261226.md)
 - [Referencia gráfica aprobada](docs/referencias/concepto-grafico-aprobado.png)
 
 **Estado: preproducción.** No existe todavía un juego jugable, motor elegido, APK, medición de rendimiento ni calendario de lanzamiento. Las ideas no equivalen a funcionalidades implementadas. El nombre es el de trabajo; falta revisar disponibilidad comercial y marcas antes de distribuir públicamente.
