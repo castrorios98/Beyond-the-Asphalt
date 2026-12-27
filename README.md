@@ -22,6 +22,7 @@ El objetivo es conducir, explorar y competir en una región ficticia costera que
 - [BTA-005: encargo Android y mejora visual](docs/BTA-005-ENCARGO-ANDROID-Y-CALIDAD.md)
 - [BTA-005: resultado, APK verificado y prueba Motorola](docs/RESULTADO-BTA005-20261226.md)
 - [BTA-006: encargo y resultado local de identidad y economía](docs/BTA-006-ENCARGO-IDENTIDAD-ECONOMIA.md)
+- [BTA-007: mundo abierto, GPS y auditoría](docs/BTA-007-ENCARGO-MUNDO-ABIERTO-GPS.md)
 - [Referencia gráfica aprobada](docs/referencias/concepto-grafico-aprobado.png)
 
 **Estado: primer APK Android de ensayo BTA-005 generado según el informe local de Codex.** Versión 0.0.5, 27,5 MB arm64, firma de depuración. Andrés aceptó conducción BTA-004; BTA-005 añade mejoras visuales, mapa, pausa, garaje y primera misión. SHA-256 del APK verificado contra manifiesto. Andrés reportó prueba inicial satisfactoria en Motorola; Lenovo, FPS sostenidos y auditoría independiente siguen pendientes. BTA-006 entregado localmente según Codex (7c5f0e1), APK 0.0.6, icono, economía, refugios y primeras misiones; GO para ensayo básico; propietario aclaró que playa/taller reubican al inicio y no pudo gastar. NO-GO mundo abierto/economía/refugios físicos; corregir en BTA-007. No hay APK público ni calendario de lanzamiento; gráficos provisionales. Las ideas no equivalen a funcionalidades implementadas. El nombre es el de trabajo; falta revisar disponibilidad comercial y marcas antes de distribuir públicamente.
