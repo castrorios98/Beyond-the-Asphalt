@@ -10,6 +10,7 @@ El objetivo es conducir, explorar y competir en una región ficticia costera que
 - [Historia principal y campaña por capítulos (propuesta, spoilers)](docs/HISTORIA-Y-CAMPANA-POR-CAPITULOS.md)
 - [Economía: ingresos, precios, combustible y progresión](docs/ECONOMIA-Y-PROGRESION-BTA.md)
 - [Refugios, propiedades y guardado](docs/REFUGIOS-PROPIEDADES-Y-GUARDADO.md)
+- [Estudio Supabase para cuentas y guardado opcional](docs/ESTUDIO-SUPABASE-20261226.md)
 - [GPS propio y lecciones de navegación](docs/GPS-Y-NAVEGACION-BTA.md)
 - [Investigación de juegos, GTA VI y técnicas 3D para móvil](docs/INVESTIGACION-JUEGOS-MUNDO-ABIERTO-20261226.md)
 - [BTA-001: resultado revisado, motores y recursos gratuitos](docs/INVESTIGACION-MOTORES-Y-RECURSOS-BTA001.md)
