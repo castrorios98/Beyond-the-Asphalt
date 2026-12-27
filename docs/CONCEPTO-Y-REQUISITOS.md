@@ -20,6 +20,17 @@ Un videojuego de automóviles para Android y tablet, con la libertad, variedad a
 - **Compatibilidad Android:** validar tanto en un teléfono Motorola Edge 50 Pro como en una tablet Lenovo Idea Tab. Confirmar variantes, resolución, Android, SoC, RAM y GPU reales antes de fijar presupuestos gráficos. No asumir que el resultado en un equipo se replica en el otro. Controles adaptables al tamaño de pantalla.
 - **Cuentas por jugador:** registro/creación del perfil de usuario, datos de progreso, garaje, moneda, preferencias y partidas separados. Diseño offline-first: el juego base debe funcionar sin conexión con el perfil local ya configurado; evitar cuentas cruzadas o pérdida de datos. Estudiar sincronización opcional, gratuita y segura entre dispositivos para continuar la misma partida; la sincronización remota no está aprobada ni implementada, ni se ha seleccionado proveedor. No confundir perfil local con cuenta autenticada en servicio remoto. No almacenar contraseñas en claro; especificar autenticación, restauración y conflicto de partidas, separación de usuarios, exportación y eliminación antes de implementar.
 
+## Historia principal — concepto aprobado (26 de diciembre, 18:07 CR)
+
+**Motor narrativo: salvar el taller familiar, resolver el pasado del padre y recuperar su automóvil emblemático.** El protagonista vuelve a la región donde creció. Hereda el antiguo taller familiar en dificultades, un vehículo modesto, facturas atrasadas, deudas y riesgo de perder el negocio. Su padre, antiguo corredor reconocido, se retiró tras un accidente sospechoso; al investigar, descubre irregularidades y deudas manipuladas por quienes buscaban apropiarse del taller. El antagonista tiene influencia en el circuito regional de carreras y posee el último automóvil emblemático construido por el padre.
+
+- Ciudad: reconstruir el taller, conocer aliados, hacer encargos y competir con rivales locales; descubrir las primeras inconsistencias de las deudas.
+- Costa: abrir nuevas oportunidades, ampliar la reputación y descubrir conexiones entre clubes, talleres, el campeonato y lo ocurrido.
+- Montaña: competir en retos técnicos, reunir las últimas pistas y llegar al campeonato que conecta las tres regiones.
+- Clímax: confrontar la verdad, recuperar el legado familiar y el automóvil. El campeonato final conecta el progreso deportivo con el objetivo personal.
+- Las carreras no son la única fuente de ingresos: trabajos, encargos, exploración y restauración también ayudan a sostener el taller y pagar deudas. No convertir la historia en un sistema de créditos reales, microtransacciones ni presión de reloj real. La tensión es narrativa: prever formas de recuperarse de derrotas, no perder definitivamente la partida por falta de dinero o no jugar durante días.
+- El conflicto general y el peso de las deudas fueron aprobados por Andrés. Quedan pendientes nombres, guion detallado, personajes, estructura exacta de capítulos, diálogo, economía y pruebas. La referencia a la motivación personal de otros juegos es conceptual; desarrollar argumento y personajes propios, no reproducir su guion ni escenas. No desviar BTA-004 del prototipo funcional para implementar la historia completa.
+
 ## Dirección de interfaz — referencias y propuesta (26 de diciembre, 18:03 CR)
 
 Andrés solicitó usar interfaces de Forza y otros juegos como referencia para adaptar una interfaz propia de Beyond the Asphalt: menús, minimapa y mapa del menú de pausa. La siguiente distribución y estilo son **propuestas**, no diseño final aprobado ni funcionalidades terminadas.
