@@ -5,14 +5,14 @@ Base aprobada: el protagonista regresa al taller de su padre; debe afrontar las 
 ## Premisa: El precio del regreso
 En la región costera ficticia de Bahía del Sol, el apellido Vega fue durante años sinónimo de mecánica de calidad y carreras limpias. Gabriel Vega, fundador del Taller Kilómetro Cero, construyó un deportivo artesanal llamado **Vértice**, diseñado para recorrer la costa y las montañas. Gabriel abandonó el automovilismo después de un accidente que puso fin a su carrera y dejó al taller al borde del cierre. Murió años más tarde, cuando la crisis económica de la familia todavía no se había resuelto.
 
-Su hijo o hija (nombre elegible por el jugador) regresa para hacerse cargo del local. Encuentra un automóvil modesto, herramientas deterioradas, cartas de cobro y una notificación que amenaza la continuidad del taller. Entre las facturas auténticas hay cargos que su padre nunca reconoció. El Vértice, que la familia creía vendido para pagar deudas, aparece en la exhibición privada de la empresa que administra el gran campeonato regional.
+Su hijo o hija (el propio jugador, protagonista sin nombre narrativo) regresa para hacerse cargo del local. Encuentra un automóvil modesto, herramientas deterioradas, cartas de cobro y una notificación que amenaza la continuidad del taller. Entre las facturas auténticas hay cargos que su padre nunca reconoció. El Vértice, que la familia creía vendido para pagar deudas, aparece en la exhibición privada de la empresa que administra el gran campeonato regional.
 
 El objetivo inmediato no es ser famoso: **impedir que se pierda el taller**. El objetivo profundo es recuperar el Vértice, limpiar el nombre de Gabriel y descubrir qué pasó realmente.
 
 ## Personajes principales (nombres provisionales)
 | Personaje | Función dramática y jugable |
 | --- | --- |
-| Protagonista | Heredero/a de Gabriel. Puede elegir identidad, nombre y apariencia. Aprende a conducir, administrar el taller y construir su propia reputación. |
+| Protagonista | Heredero/a de Gabriel, el propio jugador. No tiene nombre narrativo ni nombre elegible para los diálogos. Puede personalizar apariencia si procede. Aprende a conducir, administrar el taller y construir su propia reputación. |
 | Gabriel Vega | Padre y antiguo piloto. Presente en recuerdos, fotografías, grabaciones y documentación. Talentoso, pero humano: tomó decisiones difíciles y contrajo deudas legítimas para mantener empleos y pagar la recuperación. |
 | Elena Mora | Mecánica que trabajó con Gabriel. Enseña mantenimiento, ayuda a separar facturas reales de cobros dudosos y acompaña la reapertura. Tiene agencia propia; no es solo tutorial. |
 | Nico Salas | Conductor de encargos y organizador de encuentros. Introduce rutas, clubes y la red de amistades. Su ambición puede generar conflictos sin convertirlo necesariamente en villano. |
@@ -102,3 +102,6 @@ Nombres de personajes, región y taller; aspecto del Vértice; tono y duración 
 - Colecciones, propiedades y mejoras: 40–60 horas o más.
 - Conducción libre y actividades repetibles: sin límite de duración.
 Son metas de diseño, no mediciones o compromisos de entrega del prototipo. Priorizar misiones variadas con propósito y evitar relleno, repetición obligatoria, compras con dinero real o prolongación artificial. Validar duración y balance con ensayos reales de jugadores y ajustar sin inflar cifras. Primera sección jugable sigue siendo una muestra del capítulo inicial; no implica campaña completa.
+
+## Identidad del protagonista — decisión aprobada 26 diciembre 21:14 CR
+El protagonista es el propio jugador y no tiene nombre propio dentro de la historia. Los demás personajes se refieren al jugador como «tú» o mediante elipsis naturales, sin mencionar por nombre al protagonista ni convertir el nombre del perfil/cuenta en nombre narrativo. Los NPC sí tienen nombres o apodos coherentes con la trama (Gabriel, Elena, Nico, Maya, Darío, Tomás; nombres provisionales). Aplicar la norma a diálogos, subtítulos, mensajes, cinemáticas, objetivos y doblaje futuro; perfiles de guardado separados de la identidad de ficción. Esta decisión sustituye la propuesta anterior de nombre elegible.
