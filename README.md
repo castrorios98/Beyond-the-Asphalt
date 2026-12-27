@@ -13,6 +13,7 @@ El objetivo es conducir, explorar y competir en una región ficticia costera que
 - [Estudio Supabase para cuentas y guardado opcional](docs/ESTUDIO-SUPABASE-20261226.md)
 - [GPS propio y lecciones de navegación](docs/GPS-Y-NAVEGACION-BTA.md)
 - [Investigación de juegos, GTA VI y técnicas 3D para móvil](docs/INVESTIGACION-JUEGOS-MUNDO-ABIERTO-20261226.md)
+- [Estudio de Sculta y Three.js para el flujo de producción 3D](docs/ESTUDIO-SCULTA-THREEJS-FLUJO-3D-BTA-20261226.md)
 - [BTA-001: resultado revisado, motores y recursos gratuitos](docs/INVESTIGACION-MOTORES-Y-RECURSOS-BTA001.md)
 - [BTA-001: encargo de investigación técnica](docs/BTA-001-ENCARGO-INVESTIGACION.md)
 - [BTA-002: resultado revisado y plan de prototipo](docs/INVESTIGACION-PROTOTIPO-BTA002.md)
