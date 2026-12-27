@@ -10,6 +10,7 @@ El objetivo es conducir, explorar y competir en una región ficticia costera que
 - [Historia principal y campaña por capítulos (propuesta, spoilers)](docs/HISTORIA-Y-CAMPANA-POR-CAPITULOS.md)
 - [Economía: ingresos, precios, combustible y progresión](docs/ECONOMIA-Y-PROGRESION-BTA.md)
 - [Refugios, propiedades y guardado](docs/REFUGIOS-PROPIEDADES-Y-GUARDADO.md)
+- [GPS propio y lecciones de navegación](docs/GPS-Y-NAVEGACION-BTA.md)
 - [Investigación de juegos, GTA VI y técnicas 3D para móvil](docs/INVESTIGACION-JUEGOS-MUNDO-ABIERTO-20261226.md)
 - [BTA-001: resultado revisado, motores y recursos gratuitos](docs/INVESTIGACION-MOTORES-Y-RECURSOS-BTA001.md)
 - [BTA-001: encargo de investigación técnica](docs/BTA-001-ENCARGO-INVESTIGACION.md)
@@ -23,4 +24,4 @@ El objetivo es conducir, explorar y competir en una región ficticia costera que
 - [BTA-006: encargo y resultado local de identidad y economía](docs/BTA-006-ENCARGO-IDENTIDAD-ECONOMIA.md)
 - [Referencia gráfica aprobada](docs/referencias/concepto-grafico-aprobado.png)
 
-**Estado: primer APK Android de ensayo BTA-005 generado según el informe local de Codex.** Versión 0.0.5, 27,5 MB arm64, firma de depuración. Andrés aceptó conducción BTA-004; BTA-005 añade mejoras visuales, mapa, pausa, garaje y primera misión. SHA-256 del APK verificado contra manifiesto. Andrés reportó prueba inicial satisfactoria en Motorola; Lenovo, FPS sostenidos y auditoría independiente siguen pendientes. BTA-006 entregado localmente según Codex (7c5f0e1), APK 0.0.6, icono, economía, refugios y primeras misiones; GO para ensayo, actualización física y conservación de datos pendientes. No hay APK público ni calendario de lanzamiento; gráficos provisionales. Las ideas no equivalen a funcionalidades implementadas. El nombre es el de trabajo; falta revisar disponibilidad comercial y marcas antes de distribuir públicamente.
+**Estado: primer APK Android de ensayo BTA-005 generado según el informe local de Codex.** Versión 0.0.5, 27,5 MB arm64, firma de depuración. Andrés aceptó conducción BTA-004; BTA-005 añade mejoras visuales, mapa, pausa, garaje y primera misión. SHA-256 del APK verificado contra manifiesto. Andrés reportó prueba inicial satisfactoria en Motorola; Lenovo, FPS sostenidos y auditoría independiente siguen pendientes. BTA-006 entregado localmente según Codex (7c5f0e1), APK 0.0.6, icono, economía, refugios y primeras misiones; GO para ensayo; propietario reporta prueba satisfactoria de 0.0.6, sin prueba detallada de conservación de datos ni métricas físicas. No hay APK público ni calendario de lanzamiento; gráficos provisionales. Las ideas no equivalen a funcionalidades implementadas. El nombre es el de trabajo; falta revisar disponibilidad comercial y marcas antes de distribuir públicamente.
