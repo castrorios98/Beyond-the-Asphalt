@@ -23,3 +23,5 @@ Ambas autorizaciones están pendientes al momento de recepción del informe. No 
 
 ## Decisiones más recientes
 Mantener el concepto visual original, historia propuesta por capítulos, [economía en dólares ficticios](ECONOMIA-Y-PROGRESION-BTA.md), cero compras reales o pay-to-win, [refugios/propiedades y guardado](REFUGIOS-PROPIEDADES-Y-GUARDADO.md). No dar por implementados estos diseños recientes sin pruebas. Prioridad Android, producto PC definitivo después.
+## Autorización — 18:41 CR
+Andrés respondió afirmativamente a la recomendación de ambas descargas oficiales. Encargo de continuación para Codex: exclusivamente plantillas Godot 4.8 y Android Build-Tools 36.1.0, verificar hashes/licencias y espacio, extraer en entornos aislados, generar y verificar APK arm64 BTA-005, entregar instrucciones. Sin gastos, publicación, fusión, cambios SDK global ni instalación en dispositivos. Autorización no equivale a descarga, compilación ni prueba ejecutada.
