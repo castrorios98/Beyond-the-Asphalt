@@ -36,3 +36,6 @@ Siguiente paso: copiar APK al dispositivo con autorización del propietario, ins
 
 ## Verificación del archivo de entrega — 19:06 CR
 Se localizó la copia de entrega `BTA-005-arm64.apk` (27.499.603 bytes). SHA-256 calculado directamente: `2d918542a7f3ef76dfeb2e2d872d900b1cbfd4411575202c4d05757c1ffb99d1`, coincide con el manifiesto local Android/SHA256.txt. Esta verificación no es una auditoría del código, firma o ejecución física. Andrés recibirá primero la prueba en su Motorola. No se publicó ni instaló el APK desde esta sesión.
+
+## Aceptación inicial en Motorola — 19:08 CR
+Andrés informa «la prueba resultó bien» tras indicar que probaría en su Motorola. Es la primera aceptación física comunicada, limitada a lo que probó; no equivale a medición de 30 FPS, temperatura, evaluación de todas las funciones ni aceptación en Lenovo. Solicita sustituir el icono de Godot por un icono original de Beyond the Asphalt. El siguiente APK debe usar identidad propia en Android, icono adaptable y legible a tamaño pequeño (sin marcas de juegos o fabricantes), coherente con pantalla de inicio; presentar propuesta visual para revisión. Windows posterior debe reutilizar la marca. No cambiar identificador ni firma de la app sin valorar compatibilidad y progreso. No se han hecho cambios de código ni nuevas instalaciones en esta actualización.
