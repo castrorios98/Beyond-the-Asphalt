@@ -95,3 +95,10 @@ Nombres de personajes, región y taller; aspecto del Vértice; tono y duración 
 - Objetivo contextual discreto en HUD y ruta en minimapa; instrucciones interactivas de conducción, palanca, freno, repostaje y garaje durante misiones, no tutorial de texto largo separado. Menú de pausa muestra capítulo y resumen.
 - Diálogo/mensajes mientras se conduce cuando sea apropiado, evitando interrupciones innecesarias; animaciones de entrega de auto, portones, entrada al taller, llegada a lugar y celebración de carreras.
 - Primera escena propuesta: llegar al Taller Kilómetro Cero, Elena entrega llaves y muestra facturas; final de escena devuelve control y activa primer encargo en mapa. Mantener guion propio, progresión verificable, recursos/voz originales y rendimiento Android. Aprobación del enfoque, no evidencia de implementación; las animaciones y escenas completas siguen pendientes.
+
+## Duración objetivo del juego completo — aprobada 26 diciembre 21:13 CR
+- Campaña principal: 12–15 horas, incluido prólogo y siete capítulos. Aproximadamente 1–2 horas por capítulo, variar según historia.
+- Historia y actividades secundarias: 25–35 horas.
+- Colecciones, propiedades y mejoras: 40–60 horas o más.
+- Conducción libre y actividades repetibles: sin límite de duración.
+Son metas de diseño, no mediciones o compromisos de entrega del prototipo. Priorizar misiones variadas con propósito y evitar relleno, repetición obligatoria, compras con dinero real o prolongación artificial. Validar duración y balance con ensayos reales de jugadores y ajustar sin inflar cifras. Primera sección jugable sigue siendo una muestra del capítulo inicial; no implica campaña completa.
