@@ -1,0 +1,11 @@
+# BTA-005 — primera versión Android y mejora visual
+Encargo preparado para Codex el 26 de diciembre de 2026, 18:15 CR. BTA-004 `5c6e95651fdcdff190a1adadd68498ed949f6ceb`, conducción inicial aceptada por Andrés; ver [entrega y prueba manual](RESULTADO-BTA004-20261226.md). Rama aislada propuesta `codex/bta-005-android-y-calidad-visual`.
+
+1. Preparar export Android arm64 para Motorola Edge 50 Pro y Lenovo Idea Tab. Inventariar SDK, JDK y plantillas Godot 4.8, reutilizar lo existente. Solicitar autorización para componentes faltantes indicando fuente oficial, tamaño, licencia y necesidad; continuar con trabajo independiente mientras tanto. Sin gastos.
+2. Mejorar gráficos provisionales hacia el arte conceptual: coche, materiales, carretera, terreno costero y montañoso, vegetación, luz, sombras y reflejos optimizados; recursos originales o CC0 con licencias verificadas. No instalar Blender ni descargar activos sin autorización. No prometer nivel final del concepto.
+3. Pulir cámara, física, control táctil proporcional, pedales. Comparar Mobile/Compatibility bajo condiciones equivalentes y medir tiempos de cuadro/RAM. Objetivo 30 FPS sostenidos Android sin declararlo hasta comprobarlo en ambos dispositivos físicos.
+4. Preparar interfaz propia: inicio, pausa, mapa, minimapa funcional, garaje y partida, tomando referencias documentadas de Forza, NFS y CarX, sin copiar activos. Conservar controles aprobados.
+5. Preparar estructura de campaña conforme a [guion propuesto](HISTORIA-Y-CAMPANA-POR-CAPITULOS.md); una sección vertical del prólogo (taller/deuda/primera misión) solo si no retrasa Android. No desarrollar la campaña completa.
+6. Mantener perfiles separados, guardado/recovery, gasolina sin consumo en carreras, auxilio gratuito si no hay fondos. Repetir las 41 comprobaciones de BTA-004 y añadir regresiones.
+
+Entrega: capturas reales antes/después, pruebas, mediciones, bitácora, informe, SHA, diff y bundle. APK solo si dispone de herramientas y autorizaciones. No presentar datos PC como resultados Android. Sin publicaciones, fusiones, gastos ni instalaciones en dispositivos físicos sin autorización. Android primero; edición definitiva Windows posterior. El encargo no equivale a implementación ni a aprobación de descargas.
