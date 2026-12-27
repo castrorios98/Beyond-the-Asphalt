@@ -19,7 +19,8 @@ El objetivo es conducir, explorar y competir en una región ficticia costera que
 - [Resultado de BTA-003 y encargo BTA-004](docs/RESULTADO-BTA003-Y-ENCARGO-BTA004.md)
 - [Resultado reportado BTA-004: primera demo jugable](docs/RESULTADO-BTA004-20261226.md)
 - [BTA-005: encargo Android y mejora visual](docs/BTA-005-ENCARGO-ANDROID-Y-CALIDAD.md)
-- [BTA-005: resultado reportado y exportación pendiente](docs/RESULTADO-BTA005-20261226.md)
+- [BTA-005: resultado, APK verificado y prueba Motorola](docs/RESULTADO-BTA005-20261226.md)
+- [BTA-006: encargo de identidad y economía](docs/BTA-006-ENCARGO-IDENTIDAD-ECONOMIA.md)
 - [Referencia gráfica aprobada](docs/referencias/concepto-grafico-aprobado.png)
 
-**Estado: primer APK Android de ensayo BTA-005 generado según el informe local de Codex.** Versión 0.0.5, 27,5 MB arm64, firma de depuración. Andrés aceptó conducción BTA-004; BTA-005 añade mejoras visuales, mapa, pausa, garaje y primera misión. Pendientes verificar el APK y evidencias independientemente y probar en Motorola/Lenovo físicos. No hay APK público ni calendario de lanzamiento; gráficos provisionales. Las ideas no equivalen a funcionalidades implementadas. El nombre es el de trabajo; falta revisar disponibilidad comercial y marcas antes de distribuir públicamente.
+**Estado: primer APK Android de ensayo BTA-005 generado según el informe local de Codex.** Versión 0.0.5, 27,5 MB arm64, firma de depuración. Andrés aceptó conducción BTA-004; BTA-005 añade mejoras visuales, mapa, pausa, garaje y primera misión. SHA-256 del APK verificado contra manifiesto. Andrés reportó prueba inicial satisfactoria en Motorola; Lenovo, FPS sostenidos y auditoría independiente siguen pendientes. BTA-006 encargado, no ejecutado todavía. No hay APK público ni calendario de lanzamiento; gráficos provisionales. Las ideas no equivalen a funcionalidades implementadas. El nombre es el de trabajo; falta revisar disponibilidad comercial y marcas antes de distribuir públicamente.
