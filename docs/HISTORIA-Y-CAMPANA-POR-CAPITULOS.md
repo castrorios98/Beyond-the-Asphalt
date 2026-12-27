@@ -89,3 +89,9 @@ Un campeonato de tres etapas utiliza rutas representativas de ciudad, playa y mo
 
 ## Por revisar con Andrés
 Nombres de personajes, región y taller; aspecto del Vértice; tono y duración de capítulos; secuencia de desbloqueos; cuántas misiones por capítulo; diseño de cinemáticas; cantidades y economía. La trama general se aprobó; este guion desarrollado es una propuesta y puede ajustarse. No presupone juego ya implementado.
+
+## Presentación durante el juego — aprobada por Andrés (26 diciembre, 21:12 CR)
+- Cinemáticas breves con cámara del motor 3D, diálogo y animaciones de personajes en hitos de capítulo; conservar subtítulos, posibilidad de pausar/saltar y recuperación del control sin perder objetivos.
+- Objetivo contextual discreto en HUD y ruta en minimapa; instrucciones interactivas de conducción, palanca, freno, repostaje y garaje durante misiones, no tutorial de texto largo separado. Menú de pausa muestra capítulo y resumen.
+- Diálogo/mensajes mientras se conduce cuando sea apropiado, evitando interrupciones innecesarias; animaciones de entrega de auto, portones, entrada al taller, llegada a lugar y celebración de carreras.
+- Primera escena propuesta: llegar al Taller Kilómetro Cero, Elena entrega llaves y muestra facturas; final de escena devuelve control y activa primer encargo en mapa. Mantener guion propio, progresión verificable, recursos/voz originales y rendimiento Android. Aprobación del enfoque, no evidencia de implementación; las animaciones y escenas completas siguen pendientes.
