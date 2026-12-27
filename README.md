@@ -15,6 +15,7 @@ El objetivo es conducir, explorar y competir en una región ficticia costera que
 - [BTA-002: investigación integral para el prototipo](docs/BTA-002-ENCARGO-INVESTIGACION.md)
 - [BTA-003: encargo del primer prototipo funcional](docs/BTA-003-ENCARGO-PROTOTIPO.md)
 - [Resultado de BTA-003 y encargo BTA-004](docs/RESULTADO-BTA003-Y-ENCARGO-BTA004.md)
+- [Resultado reportado BTA-004: primera demo jugable](docs/RESULTADO-BTA004-20261226.md)
 - [Referencia gráfica aprobada](docs/referencias/concepto-grafico-aprobado.png)
 
-**Estado: prototipado inicial.** BTA-003 tiene código local, pero la primera ejecución en Godot 4.8 ha demostrado errores de arranque. No existe todavía juego jugable, APK, medición móvil ni calendario de lanzamiento. Las ideas no equivalen a funcionalidades implementadas. El nombre es el de trabajo; falta revisar disponibilidad comercial y marcas antes de distribuir públicamente.
+**Estado: primera demo técnica BTA-004 en PC.** Según la entrega local de Codex, ya arranca gráficamente y permite conducir en Godot 4.8; 41 comprobaciones aprobadas. Pendiente prueba manual de Andrés y revisión independiente. Gráficos provisionales; no hay APK, medición física Android ni calendario de lanzamiento. Las ideas no equivalen a funcionalidades implementadas. El nombre es el de trabajo; falta revisar disponibilidad comercial y marcas antes de distribuir públicamente.
