@@ -1,6 +1,9 @@
 # Beyond the Asphalt — economía y progresión
 26 de diciembre de 2026. **Diseño inicial de balance, pendiente de validación jugando.** Andrés solicitó definir ingresos, pérdidas, precios y combustible, y expresó que las actividades de mundo abierto también deben generar ingresos. Los valores son moneda ficticia, no precios reales. Conservar coste cero del desarrollo y no introducir compras con dinero real. No constituye funcionalidad implementada.
 
+## Regla aprobada: sin compras dentro de la aplicación
+Andrés confirmó expresamente el 26 de diciembre a las 18:31 CR que no habrá compras con dinero real dentro de la app ni pay-to-win. Todos los vehículos, mejoras, recursos y ventajas de progresión deben conseguirse jugando. No integrar tiendas de pagos, monedas premium, pases de pago, cajas de recompensa comprables ni ventajas económicas o competitivas de pago. La moneda $ es ficticia. Las compras con saldo ganado en el juego (vehículos, combustible, taller) se mantienen. No introducir publicidad obligatoria como condición para avanzar.
+
 ## Principio
 El dinero debe tener utilidad y las decisiones sentirse importantes: salvar el taller, comprar o restaurar vehículos, abastecerse, reparar y mejorar. Pero debe ser posible avanzar sin ganar todas las carreras. Exploración y encargos deben ofrecer un camino viable, sin horas de repetición obligatoria. No penalizar períodos sin jugar: sin deuda basada en reloj real, consumos offline, multas por ausencia ni cobros monetarios reales.
 
