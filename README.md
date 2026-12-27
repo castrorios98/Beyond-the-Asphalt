@@ -9,6 +9,7 @@ El objetivo es conducir, explorar y competir en una región ficticia costera que
 - [Documento de diseño y decisiones de concepto](docs/CONCEPTO-Y-REQUISITOS.md)
 - [Historia principal y campaña por capítulos (propuesta, spoilers)](docs/HISTORIA-Y-CAMPANA-POR-CAPITULOS.md)
 - [Economía: ingresos, precios, combustible y progresión](docs/ECONOMIA-Y-PROGRESION-BTA.md)
+- [Refugios, propiedades y guardado](docs/REFUGIOS-PROPIEDADES-Y-GUARDADO.md)
 - [Investigación de juegos, GTA VI y técnicas 3D para móvil](docs/INVESTIGACION-JUEGOS-MUNDO-ABIERTO-20261226.md)
 - [BTA-001: resultado revisado, motores y recursos gratuitos](docs/INVESTIGACION-MOTORES-Y-RECURSOS-BTA001.md)
 - [BTA-001: encargo de investigación técnica](docs/BTA-001-ENCARGO-INVESTIGACION.md)
