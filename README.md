@@ -1,4 +1,4 @@
-# Beyond the Asphalt
+**[Encargo a Kilo: cierre independiente de verificaciones BTA-007 — 27 dic. 2026](docs/ENCARGO-KILO-BTA-CIERRE-VERIFICACIONES-20261227.md):** cerrar evidencias de mundo abierto, conducción, GPS, persistencia, APK, licencias/GLB y línea base; preparar protocolos Motorola/Lenovo. Sin modificar el juego, instalar herramientas ni ejecutar piloto.\n\n# Beyond the Asphalt
 
 **Más allá del asfalto.** Concepto de videojuego de conducción en mundo abierto para Android y tablets, con estética 3D realista estilizada y experiencia arcade.
 
