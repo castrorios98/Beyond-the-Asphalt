@@ -1,3 +1,5 @@
+- [Resultado de investigación de ruta técnica BTA](docs/RESULTADO-INVESTIGACION-RUTA-TECNICA-BTA-20261227.md): Godot 4.8 + glTF/GLB + Blender; Sculta y Three.js descartados para producción; quedan pendientes APK, GLB, instalación y mediciones físicas. Registro basado en el informe comunicado; sin implementación ni GO.
+
 # Beyond the Asphalt
 
 **Más allá del asfalto.** Concepto de videojuego de conducción en mundo abierto para Android y tablets, con estética 3D realista estilizada y experiencia arcade.
